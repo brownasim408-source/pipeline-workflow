@@ -7,9 +7,9 @@ on:
 
 jobs:  
    docker:  
-     runs-on: ubuntu-latest  
+      runs-on: ubuntu-latest  
 
-  steps:  
+      steps:  
     - name: Checkout source  
       uses: actions/checkout@v4  
 
